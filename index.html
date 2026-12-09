@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Creative and accessible one-page professional portfolio site with about, projects, resume, and contact sections."
+      content="Ashley Sawicke, a computer science student at the University of Michigan. Explore her software engineering experience and selected projects."
     />
     <title>Portfolio | Ashley Sawicke</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -14,8 +14,8 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-3EitdTki.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BLpsNZa3.css">
+    <link rel="stylesheet" href="./assets/portfolio-10aec6fdbc0a.css" />
+    <script type="module" src="./assets/portfolio-02df60a1d241.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -26,8 +26,8 @@
 
         <nav class="site-nav" aria-label="Primary navigation">
           <a href="#about" data-nav="about">About</a>
-          <a href="#projects" data-nav="projects">Projects</a>
           <a href="#resume" data-nav="resume">Resume</a>
+          <a href="#projects" data-nav="projects">Projects</a>
         </nav>
 
         <button class="contact-trigger" type="button" data-open-contact>Contact Me</button>
@@ -35,7 +35,7 @@
 
       <main id="main-content">
         <section class="hero panel reveal" id="about">
-          <div class="hero-media" aria-hidden="true">
+          <div class="hero-media">
             <div class="profile-ring">
               <img
                 class="profile-photo"
@@ -47,115 +47,16 @@
           </div>
 
           <div class="hero-copy prose">
-            <p class="eyebrow">About</p>
-            <h1>Hey, I'm <span>Ashley Sawicke.</span> Here you can check out what I'm working on.</h1>
+            <h1>Hi, I'm <span>Ashley Sawicke.</span></h1>
             <p>
-              I’m a University of Michigan computer science student who wants to build software that
-              reaches people underserved by existing infrastructure. I’m drawn to distributed systems
-              and scalable, fault-tolerant architecture, and I like working in ambiguous, fast-moving
-              environments where I can see the impact of what I ship.
+              I study computer science at the University of Michigan. I’m interested in how distributed systems
+              can make software more reliable for people with limited access to infrastructure. At Corning,
+              I worked on tools that technicians could use right on the production floor.
             </p>
             <div class="action-row">
-              <a class="button button-primary" href="#projects">View projects</a>
-              <a class="button button-secondary" href="#resume">View resume</a>
+              <a class="button button-primary" href="#resume">View resume</a>
+              <a class="button button-secondary" href="#projects">View projects</a>
             </div>
-          </div>
-        </section>
-
-        <section class="section-block" id="projects">
-          <div class="section-heading reveal">
-            <h2 class="eyebrow">Projects</h2>
-          </div>
-
-          <div class="project-grid">
-            <article class="panel project-card reveal" id="project-fruit-nutrition-app">
-              <img class="project-image" src="./assets/friut-BHdLuGsJ.png" alt="Fruit nutrition app preview" draggable="false" />
-              <div>
-                <p class="card-label">Michigan Data Science Team</p>
-                <h3>Fruit Nutrition Information App</h3>
-                <p>
-                  Designed and trained a convolutional neural network with TensorFlow and Keras on a
-                  curated Kaggle dataset to identify fruit categories in real time.
-                </p>
-                <p>
-                  Processed 5,000+ images with OpenCV and NumPy, using normalization, rotation, and
-                  adaptive contrast adjustments to improve classification performance.
-                </p>
-                <div class="tag-row">
-                  <span>TensorFlow</span>
-                  <span>Keras</span>
-                  <span>OpenCV</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="panel project-card reveal" id="project-quantum-uno">
-              <img class="project-image" src="./assets/quantum-CJ6fR_vD.png" alt="Quantum UNO project preview" draggable="false" />
-              <div>
-                <p class="card-label">QuantUM</p>
-                <h3>Quantum-Inspired UNO Game</h3>
-                <p>
-                  Directed a team building a Unity-based UNO game with quantum-inspired mechanics like
-                  superposition, entanglement, and quantum circuit gates.
-                </p>
-                <p>
-                  Managed version control and used object-oriented programming principles to create
-                  dynamic gameplay, animations, and card interactions.
-                </p>
-                <div class="tag-row">
-                  <span>Unity</span>
-                  <span>C#</span>
-                  <span>Game Design</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="panel project-card reveal" id="project-graph-optimization">
-              <img class="project-image" src="./assets/graph-sPhCmV0x.png" alt="Graph optimization project preview" draggable="false" />
-              <div>
-                <p class="card-label">Academic Project</p>
-                <h3>Graph Optimization Algorithm</h3>
-                <p>
-                  Built a C++ program implementing MST and TSP algorithms to design efficient pathways
-                  for route planning and canal construction scenarios.
-                </p>
-                <p>
-                  Used graphs, distance matrices, recursive search, branch-and-bound, and 2-opt
-                  improvement to balance speed with solution quality across large input sets.
-                </p>
-                <div class="tag-row">
-                  <span>C++</span>
-                  <span>Algorithms</span>
-                  <span>Optimization</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="panel project-card reveal">
-              <img class="project-image" src="./assets/spotifyimage-BhIiSQOl.png" alt="Spotify artist gender analysis output preview" draggable="false" />
-              <div>
-                <p class="card-label">Independent Project</p>
-                <h3>
-                  <a href="https://github.com/asawicke/spotify-artist-gender-analysis" target="_blank" rel="noopener noreferrer">
-                    Spotify Artist Gender Analysis
-                  </a>
-                </h3>
-                <p>
-                  Analyzed gender representation among artists on popular Spotify playlists by pulling
-                  track and artist data through the Spotify Web API and estimating artist gender from
-                  first names with the Genderize API.
-                </p>
-                <p>
-                  Aggregated results across editorial playlists to surface a clear gender imbalance,
-                  with male artists appearing nearly twice as often as female artists.
-                </p>
-                <div class="tag-row">
-                  <span>Python</span>
-                  <span>Spotify API</span>
-                  <span>Data Analysis</span>
-                </div>
-              </div>
-            </article>
           </div>
         </section>
 
@@ -301,6 +202,92 @@
             </article>
           </div>
         </section>
+
+        <section class="section-block" id="projects">
+          <div class="section-heading reveal">
+            <h2 class="eyebrow">Projects</h2>
+          </div>
+
+          <div class="project-grid">
+            <article class="panel project-card reveal" id="project-fruit-nutrition-app">
+              <img class="project-image" src="./assets/friut-BHdLuGsJ.png" alt="Fruit nutrition app preview" draggable="false" />
+              <div>
+                <p class="card-label">Michigan Data Science Team</p>
+                <h3>Fruit Nutrition Information App</h3>
+                <p>
+                  How do you look up nutrition information for a fruit you can’t name? On the Michigan Data Science Team,
+                  I worked on the first step: recognizing the fruit in a photo. I trained the classifier on images
+                  with varied rotations and contrast so it could recognize the same fruit under different conditions.
+                </p>
+                <div class="tag-row">
+                  <span>TensorFlow</span>
+                  <span>Keras</span>
+                  <span>OpenCV</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="panel project-card reveal" id="project-quantum-uno">
+              <img class="project-image" src="./assets/quantum-CJ6fR_vD.png" alt="Quantum UNO project preview" draggable="false" />
+              <div>
+                <p class="card-label">QuantUM</p>
+                <h3>Quantum-Inspired UNO Game</h3>
+                <p>
+                  For QuantUM, I led a team creating a playable UNO variant around quantum ideas.
+                  The Unity game uses mechanics inspired by superposition, entanglement, and quantum
+                  circuit gates, with animations supporting the card interactions.
+                </p>
+                <div class="tag-row">
+                  <span>Unity</span>
+                  <span>C#</span>
+                  <span>Game Design</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="panel project-card reveal" id="project-graph-optimization">
+              <img class="project-image" src="./assets/graph-sPhCmV0x.png" alt="Graph optimization project preview" draggable="false" />
+              <div>
+                <p class="card-label">Academic Project</p>
+                <h3>Graph Optimization Algorithm</h3>
+                <p>
+                  Connecting towns by canal and planning a round trip sound similar, but they ask different questions.
+                  For this C++ assignment, I used a minimum spanning tree to connect all locations with the least total length.
+                  For the round trip, I compared a fast approximate route with a search for the shortest one.
+                </p>
+                <div class="tag-row">
+                  <span>C++</span>
+                  <span>Algorithms</span>
+                  <span>Optimization</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="panel project-card reveal">
+              <img class="project-image" src="./assets/spotifyimage-BhIiSQOl.png" alt="Spotify artist gender analysis output preview" draggable="false" />
+              <div>
+                <p class="card-label">Independent Project</p>
+                <h3>
+                  <a href="https://github.com/asawicke/spotify-artist-gender-analysis" target="_blank" rel="noopener noreferrer">
+                    Spotify Artist Gender Analysis
+                  </a>
+                </h3>
+                <p>
+                  Whose music gets featured on Spotify’s editorial playlists? I used track credits to study that question.
+                  In the playlists I sampled, first-name estimates classified artists as male nearly twice as often
+                  as female. Stage names, groups, and the limits of guessing gender from a name all affect that comparison.
+                </p>
+                <p class="project-note"><strong>An idea for a future version</strong> is to let listeners compare playlists they choose.</p>
+                <div class="tag-row">
+                  <span>Python</span>
+                  <span>Spotify API</span>
+                  <span>Data Analysis</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
       </main>
 
       <footer class="site-footer">
