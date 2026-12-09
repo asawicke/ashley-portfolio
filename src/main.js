@@ -13,29 +13,42 @@ const sections = navLinks
 function setActiveLink(activeId) {
   navLinks.forEach((link) => {
     if (link.getAttribute('data-nav') === activeId) {
-      link.setAttribute('aria-current', 'page');
+      link.setAttribute('aria-current', 'location');
     } else {
       link.removeAttribute('aria-current');
     }
   });
 }
 
-if ('IntersectionObserver' in window && sections.length > 0) {
-  const sectionObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          setActiveLink(entry.target.id);
-        }
-      });
-    },
-    { threshold: 0.5 },
-  );
+function updateActiveLink() {
+  if (sections.length === 0) return;
 
-  sections.forEach((section) => sectionObserver.observe(section));
-} else if (navLinks[0]) {
-  setActiveLink(navLinks[0].dataset.nav || 'about');
+  const marker = window.innerHeight * 0.32;
+  let activeSection = sections[0];
+
+  sections.forEach((section) => {
+    if (section.getBoundingClientRect().top <= marker) {
+      activeSection = section;
+    }
+  });
+
+  setActiveLink(activeSection.id);
 }
+
+let scrollUpdateQueued = false;
+function queueActiveLinkUpdate() {
+  if (scrollUpdateQueued) return;
+  scrollUpdateQueued = true;
+  window.requestAnimationFrame(() => {
+    updateActiveLink();
+    scrollUpdateQueued = false;
+  });
+}
+
+window.addEventListener('scroll', queueActiveLinkUpdate, { passive: true });
+window.addEventListener('resize', queueActiveLinkUpdate);
+window.addEventListener('hashchange', queueActiveLinkUpdate);
+updateActiveLink();
 
 const revealElements = document.querySelectorAll('.reveal');
 if (revealElements.length > 0 && 'IntersectionObserver' in window) {
@@ -48,7 +61,7 @@ if (revealElements.length > 0 && 'IntersectionObserver' in window) {
         }
       });
     },
-    { threshold: 0.18 },
+    { threshold: 0 },
   );
 
   revealElements.forEach((element) => observer.observe(element));
@@ -94,7 +107,7 @@ contactForm?.addEventListener('submit', (event) => {
   const subject = String(formData.get('subject') || '').trim();
   const message = String(formData.get('message') || '').trim();
 
-  const recipient = 'your-email@example.com';
+  const recipient = 'asawicke@gmail.com';
   const mailSubject = encodeURIComponent(subject || 'Portfolio inquiry');
   const body = encodeURIComponent(`From: ${email}\n\n${message}`);
 
