@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" fill="none">
+<defs>
+<g id="star"><path d="M0-9Q1-1 8 0 1 1 0 9-1 1-8 0-1-1 0-9Z" fill="currentColor"/></g>
+<g id="fairy" stroke="#514454" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M0 8C-16-24-29-9-15 5q2 3 14 5C-19 3-23 14-9 16Z" fill="#b8dcca"/><path d="M1 7C0-22 16-23 14-8 12 0 5 7 1 10Z" fill="#fbc4d8"/><circle cx="3" cy="3" r="4.6" fill="#e9bb9f"/><path d="m1 9 5 1 2 14-14-5Z" fill="#e791b1"/><path d="m2 13-9 4-8-3m18-1 8-4 4-6M-1 21l-6 9-8-1m19-7-1 12-7 6"/><path d="m13 5 7-13"/><use href="#star" transform="translate(21 -10) scale(.43)" color="#b77164" stroke="none"/></g>
+</defs>
+<g stroke-linecap="round" stroke-width="7"><path d="M12 186Q134 125 201 67T356 39" stroke="#ea9aac"/><path d="M19 188Q134 136 204 76T355 48" stroke="#f1ae81"/><path d="M21 193Q139 141 207 85T354 57" stroke="#f0d79a"/><path d="M27 196Q145 146 211 94T354 66" stroke="#a8c897"/><path d="M32 199Q151 150 216 102T353 75" stroke="#84b8b2"/></g>
+<g fill="#fffafc" stroke="#b3aabb" stroke-width="1.8"><path d="M283 98q-10-1-9-8t12-7q1-16 16-17 13-1 18 10 7-9 17-4 11 4 10 15 14-2 15 6 1 7-11 7Z"/><path d="M56 139q-8-1-8-7t9-6q3-12 14-12 8-1 13 5 10-6 17 1 4 3 4 8 10-1 10 6t-11 6Z"/></g>
+<use href="#fairy" transform="translate(191 48) rotate(-12) scale(1.2)"/><use href="#fairy" transform="translate(284 139) rotate(19) scale(.85)"/>
+<g color="#ce7998"><use href="#star" transform="translate(119 80)"/><use href="#star" transform="translate(352 130) scale(.55)"/><use href="#star" transform="translate(219 135) scale(.7)"/></g>
+<g color="#8aa878"><use href="#star" transform="translate(259 35) scale(.72)"/><use href="#star" transform="translate(138 179) scale(.8)"/><use href="#star" transform="translate(387 63)"/></g>
+<g fill="#d59583"><circle cx="111" cy="158" r="2"/><circle cx="226" cy="29" r="3"/><circle cx="251" cy="156" r="2"/><circle cx="372" cy="115" r="3"/></g></svg>
