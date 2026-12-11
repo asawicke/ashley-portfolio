@@ -1,8 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
-<g transform="rotate(24 28 28)" stroke="#33493b" stroke-linecap="round" stroke-linejoin="round">
-<path d="M23 13q-5-9-7-6m17 6q5-9 7-6M14 22l-6-3m5 12H6m11 8-7 4m32-21 6-3m-5 12h7m-10 8 7 4" fill="none" stroke-width="2.4"/>
-<ellipse cx="28" cy="15" rx="9" ry="8" fill="#425547" stroke-width="2"/>
-<path d="M28 13C9 13 8 37 19 46q9 7 18-1c12-12 9-32-9-32Z" fill="#c4e1a9" stroke-width="2"/>
-<path d="M28 14q-3 18 1 34" fill="none" stroke-width="1.7"/>
-<g fill="#f5a7be" stroke="#b86c86" stroke-width=".8"><circle cx="19.5" cy="23" r="3.3"/><circle cx="18.7" cy="35" r="4"/><circle cx="35.8" cy="23" r="3.3"/><circle cx="37" cy="35" r="4"/><circle cx="24" cy="42" r="2"/><circle cx="32.5" cy="42" r="2"/></g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Robotic ladybug</title>
+  <g transform="rotate(18 32 32)" stroke="#33493b" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="none" stroke-width="3">
+      <path d="m26 13-4-7h-5m21 7 4-7h5"/>
+      <path d="M18 26h-7l-4-5m10 14H8l-4 4m16 5-7 4-1 6m34-28h7l4-5m-10 14h9l4 4m-16 5 7 4 1 6"/>
+    </g>
+    <g fill="#f5a7be" stroke-width="1.6"><circle cx="17" cy="6" r="2.3"/><circle cx="47" cy="6" r="2.3"/></g>
+    <rect x="21" y="10" width="22" height="14" rx="5" fill="#33493b" stroke-width="2"/>
+    <path d="M25 15h4m6 0h4" fill="none" stroke="#f5a7be" stroke-width="2.6"/>
+    <path d="m25 20 7-2 7 2 8 8 2 14-7 10-10 5-10-5-7-10 2-14Z" fill="#c4e1a9" stroke-width="2.6"/>
+    <path d="M32 20v34m-14-22 6 2v6m22-8-6 2v6" fill="none" stroke-width="1.5"/>
+    <g fill="#f5a7be" stroke="#a6657d" stroke-width="1.1"><circle cx="24.5" cy="27" r="3.9"/><circle cx="39.5" cy="27" r="3.9"/><circle cx="23.6" cy="43" r="4.2"/><circle cx="40.4" cy="43" r="4.2"/></g>
+  </g>
+</svg>

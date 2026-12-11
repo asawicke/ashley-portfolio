@@ -6,7 +6,7 @@ export const profile = {
   portrait: 'media/ashley.webp',
   location: 'Ann Arbor, Michigan',
   intro: 'Ashley Sawicke studies Computer Science and Engineering and Philosophy at the University of Michigan.',
-  about: 'At Corning, I worked on tools used by people on the production floor. That experience shaped the question I bring to software projects now: what does someone actually need to do next?'
+  about: 'I’m finishing up my last semester of college, and I’m excited about where I can go from here. I’d love to bring my interests in technology and social welfare together in the work I do next.'
 };
 
 // Home uses these IDs in this order. Projects shows every entry below.
@@ -22,7 +22,7 @@ export const projects = [
     links: [['View project code', 'https://github.com/asawicke/carryon-spending']]
   },
   {
-    id: 'quantum-uno', date: 'Showcase · Apr 2025', title: 'Quantum UNO', context: 'QuantUM · Student project team',
+    id: 'quantum-uno', date: '2025', title: 'Quantum UNO', context: 'QuantUM · Student project team',
     tech: ['Unity', 'C#'], art: 'cards',
     summary: 'A familiar card game with a new question: what happens when a card can have more than one value?',
     story: 'Our QuantUM team used UNO as a starting point for exploring superposition, entanglement, and quantum gates through play. A familiar deck gave players a way into concepts that usually start with equations.',
@@ -30,7 +30,7 @@ export const projects = [
     image: 'media/quantum.png', alt: 'A Quantum UNO instruction card introduces entangled cards.'
   },
   {
-    id: 'stock-summarizer', date: 'Prototype · Nov 2024', title: 'Stock Market Data Summarizer', context: 'Michigan Data Science Team · LLM Augmentation',
+    id: 'stock-summarizer', date: '2024', title: 'Stock Market Data Summarizer', context: 'Michigan Data Science Team · LLM Augmentation',
     tech: ['Python', 'MongoDB', 'OpenAI'], art: 'terminal',
     summary: 'Ask a question in a terminal and read a plain-language summary of recent closing prices.',
     story: 'My teammate and I built a command-line prototype for people learning to read stock data. Enter a question and a ticker, and the program fetches daily prices, selects relevant closing-price records, and asks a language model to summarize them.',
@@ -38,7 +38,7 @@ export const projects = [
     links: [['Read the walkthrough', 'https://github.com/asawicke/llm-augmentation/blob/main/README.md']]
   },
   {
-    id: 'spotify', date: 'Published Sep 2025', title: 'Who gets heard on Spotify?', context: 'Independent project',
+    id: 'spotify', date: '2025', title: 'Who gets heard on Spotify?', context: 'Independent project',
     tech: ['Python', 'Spotify Web API'], art: 'sound',
     summary: 'An investigation into artist representation on editorial playlists, using track credits as the starting point.',
     story: 'I wanted to know whose music editorial playlists put in front of listeners. I gathered artist credits from Spotify and used first-name estimates to compare representation across the sampled playlists.',
@@ -46,7 +46,7 @@ export const projects = [
     links: [['Explore the analysis', 'https://github.com/asawicke/spotify-artist-gender-analysis']]
   },
   {
-    id: 'fruit', date: 'Final expo · Apr 2025', title: 'Fruit Nutrition App', context: 'Michigan Data Science Team',
+    id: 'fruit', date: '2025', title: 'Fruit Nutrition App', context: 'Michigan Data Science Team',
     tech: ['TensorFlow', 'Keras', 'OpenCV'], art: 'fruit',
     summary: 'Recognize a fruit from its photo as the first step toward looking up its nutrition information.',
     story: 'Someone holding an unfamiliar fruit may have a camera handy before they know what name to search for. Our team explored image classification as the first step in that lookup.',
@@ -54,7 +54,7 @@ export const projects = [
     image: 'media/pomegranate.svg', alt: 'Pomegranate cutaway with guide lines to the arils, membrane, and rind.'
   },
   {
-    id: 'graph', date: 'Apr 2025', title: 'Routes and Networks', context: 'University of Michigan · Academic project',
+    id: 'graph', date: '2025', title: 'Routes and Networks', context: 'University of Michigan · Academic project',
     tech: ['C++', 'Graph algorithms'], art: 'graph',
     summary: 'How does the answer change when you need a connected network versus a round trip?',
     story: 'The same set of locations can describe two different tasks. A canal network has to connect every location with as little construction as possible. A traveling route has to visit each one and return to its starting point.',

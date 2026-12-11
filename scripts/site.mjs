@@ -13,12 +13,12 @@ for(const p of projects){if(!/^[a-z0-9-]+$/.test(p.id)||pages.has(`projects/${p.
 if(featured.length!==3||featured.some(id=>!projects.some(p=>p.id===id)))throw Error('Choose three existing project IDs for Home.');
 mkdirSync(output,{recursive:true});cpSync(join(root,'public'),output,{recursive:true});
 for(const name of ['styles.css','interactions.js'])copyFileSync(join(root,'src',name),join(output,name));
-const versions = Object.fromEntries(['styles.css', 'interactions.js'].map(name => {
+const versions = Object.fromEntries(['styles.css', 'interactions.js', 'media/ladybug.svg'].map(name => {
   const bytes = readFileSync(join(output, name));
   return [name, createHash('sha256').update(bytes).digest('hex').slice(0, 12)];
 }));
 for (const [path, html] of pages) {
-  const versioned = html.replace(/(styles\.css|interactions\.js)(?=")/g,
+  const versioned = html.replace(/(styles\.css|interactions\.js|media\/ladybug\.svg)(?=")/g,
     name => name + '?v=' + versions[name]);
   mkdirSync(dirname(join(output, path)), {recursive:true});
   writeFileSync(join(output, path), versioned);

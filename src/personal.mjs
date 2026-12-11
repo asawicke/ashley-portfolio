@@ -4,10 +4,16 @@ export const bio = [
   'I believe with collective action we can solve the world’s most pressing problems. I’m driven by fostering a better world for future generations.'
 ];
 
-export const also = 'outdoor explorer, runner, movie-lover, symphony orchestra enthusiast, up-and-coming writer.';
+export const also = 'outdoor-explorer, runner, bouldering beginner, film-lover, tech-tinkerer, symphony orchestra enthusiast.';
 export const letterboxd = 'https://letterboxd.com/ashlikesfilmss/';
 export const resumePdf = 'media/Ashley-Sawicke-Resume.pdf';
 export const contactMessage = 'I’d love to connect about future collaborations, current happenings in the tech sphere, shared hobbies (I have about a 1–2 business day recommended movie watching system), or further questions about my work! Once again, I appreciate you stopping by!';
+
+export const timeline = [
+  ['2005–2023', 'Grew up in Michigan, scooped ice cream, worked at a donut shop, and figured a few things out along the way.'],
+  ['2023–2027', 'Studying computer science and philosophy at Michigan. Somewhere between my first program and my senior capstone, I found my stride.'],
+  ['2027–?', 'I want to spend my career solving problems that matter to people, and keep building things just to see if I can.']
+];
 
 export const recordings = [
   {title: 'The Jungle', composer: 'Wynton Marsalis · Symphony No. 4', performers: 'Jazz at Lincoln Center Orchestra & Melbourne Symphony Orchestra', cover: 'jungle.webp', url: 'https://wyntonmarsalis.org/discography/title/the-jungle'},

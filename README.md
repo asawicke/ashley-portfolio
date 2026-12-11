@@ -6,11 +6,11 @@
 
 | I want to change… | Where to edit |
 | --- | --- |
-| My welcome, Letterboxd, contact message, music, charts or causes | [src/personal.mjs](src/personal.mjs). Each chart has its own caption, source link, image filename and alt text. |
+| My welcome, Letterboxd, contact message, timeline, music, charts or causes | [src/personal.mjs](src/personal.mjs). Each chart has its own caption, source link, image filename and alt text. |
 | Email, professional bio, portrait or social accounts | `profile` in [src/content.mjs](src/content.mjs). The portrait is a square image displayed as a circle. |
 | Résumé PDF | Replace [public/media/Ashley-Sawicke-Resume.pdf](public/media/Ashley-Sawicke-Resume.pdf) with the new PDF using the same name. The Home button will open it. |
 | Work experience, education or skills shown on Home | Edit `experience` and `education` in [src/content.mjs](src/content.mjs). These are independent of the PDF. Related project links live in `experiencePanel()` in [src/pages.mjs](src/pages.mjs). |
-| Project description, tools, date or status | Edit the project's entry in [src/content.mjs](src/content.mjs). Set `date` to a month/year, a milestone, or `In progress`. It appears on cards and project pages. |
+| Project description, tools, date or status | Edit the project's entry in [src/content.mjs](src/content.mjs). Set `date` to a four-digit year or `In progress`. It appears on cards and project pages. |
 | Order of projects or featured cards on Home | Reorder `projects` or change the three IDs in `featured`. Keep existing project IDs so bookmarked URLs still work. |
 | Palette, typography, spacing or responsive layout | [src/styles.css](src/styles.css). Light and dark color variables are at the top. The Home, About and Contact layout rules are grouped below. |
 | Illustrated logo, pomegranate or Contact artwork | The three SVG files in [public/media](public/media). Album covers and charts are in the same folder. |
