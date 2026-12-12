@@ -1032,7 +1032,8 @@ summary:focus-visible { outline:3px solid var(--blue); outline-offset:4px; }
 .stars li::before { content:'✦'; color:var(--pink); position:absolute; left:0; top:0; }
 .stars a, .bookmarks a { text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:1px; }
 .about-notes, .ideasgrid, .chartgrid { margin-top:var(--gap); }
-.about-notes { display:grid; grid-template-columns:minmax(0,2.2fr) minmax(250px,1fr); gap:var(--gap); }
+.about-notes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--gap); }
+.about-notes > .inspiration { margin-top:0; }
 .chapters, .listening { padding:clamp(24px,3vw,38px); }
 .chapters h2 { font-size:clamp(32px,3.2vw,43px); }
 .chapters dl { margin:20px 0 0; }
@@ -1042,7 +1043,7 @@ summary:focus-visible { outline:3px solid var(--blue); outline-offset:4px; }
 .chapters dd { margin:0; max-width:54ch; line-height:1.48; }
 .listening { align-self:start; background:var(--soft); }
 .listening h2 { font-family:inherit; font-size:14px; font-weight:600; line-height:1.4; letter-spacing:0; }
-.album-pair { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap:12px; margin-top:15px; }
+.album-pair { max-width:280px; display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap:12px; margin-top:15px; }
 .recording { display:block; border-radius:5px; }
 .recording img { width:100%; height:auto; aspect-ratio:1; object-fit:cover; border-radius:5px; box-shadow:0 2px 7px #13241929; }
 .recording:hover img { outline:2px solid var(--blue); outline-offset:2px; }
