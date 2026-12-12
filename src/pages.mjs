@@ -1,4 +1,4 @@
-import {bio, also, letterboxd, resumePdf, contactMessage, timeline, recordings, bookmarks} from './personal.mjs';
+import {bio, also, resumePdf, contactMessage, timeline, recordings, bookmarks} from './personal.mjs';
 import {profile,projects,featured,experience,education} from './content.mjs';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -47,7 +47,7 @@ function about() {
   const albums = recordings.map(r =>
     `<a class="recording" href="${esc(r.url)}"><img src="../media/${esc(r.cover)}" alt="${esc(r.title)} — ${esc(r.composer)}" width="112" height="112" loading="lazy"></a>`).join('');
   const links = bookmarks.map(([title,description,url])=>`<li><a href="${url}">${esc(title)} ↗</a><p>${esc(description)}</p></li>`).join('');
-  return layout('About',b,'About','My interests, listening shelf, and the questions that shape my work.',`<div class="aboutgrid"><section class="tile bio">${portrait(b)}<h1>About me</h1><p class="intro">${esc(profile.about)}</p><a class="textlink" href="#resume">My experiences →</a></section><section class="tile personal"><h2>Outside of class</h2><ul class="stars"><li>Avid movie watcher<ul class="stars"><li>Check out <a href="${letterboxd}">my Letterboxd</a> to see what I’ve been watching</li></ul></li><li>Newly established half-marathon runner</li><li>Big fan of everything outdoors</li><li>Reader</li><li>Computer gamer</li><li>Lover of symphonies</li></ul></section></div>
+  return layout('About',b,'About','My interests, listening shelf, and the questions that shape my work.',`<div class="aboutgrid"><section class="tile bio">${portrait(b)}<h1>About me</h1><p class="intro">${esc(profile.about)}</p><a class="textlink" href="#resume">My experiences →</a></section><section class="tile personal"><h2>Outside of class</h2><ul class="stars"><li>Avid movie watcher</li><li>Newly established half-marathon runner</li><li>Big fan of everything outdoors</li><li>Reader</li><li>Computer gamer</li><li>Lover of symphonies</li></ul></section></div>
 <div class="about-notes">
   <section class="tile chapters"><h2>A brief timeline</h2><dl>${chapters}</dl></section>
   ${experiencePanel(b)}
