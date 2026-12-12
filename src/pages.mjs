@@ -1,4 +1,4 @@
-import {bio, also, letterboxd, resumePdf, contactMessage, timeline, recordings, charts, bookmarks} from './personal.mjs';
+import {bio, also, letterboxd, resumePdf, contactMessage, timeline, recordings, bookmarks} from './personal.mjs';
 import {profile,projects,featured,experience,education} from './content.mjs';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -46,14 +46,13 @@ function about() {
     `<div><dt>${esc(years)}</dt><dd>${esc(text)}</dd></div>`).join('');
   const albums = recordings.map(r =>
     `<a class="recording" href="${esc(r.url)}"><img src="../media/${esc(r.cover)}" alt="${esc(r.title)} — ${esc(r.composer)}" width="112" height="112" loading="lazy"></a>`).join('');
-  const graphics = charts.map(c=>`<figure class="chart-card"><a class="chart-image" href="../media/${c.image}" aria-label="Enlarge chart: ${esc(c.title)}"><img loading="lazy" src="../media/${c.image}" alt="${esc(c.alt)}"></a><figcaption><h3>${esc(c.title)}</h3><p>${esc(c.caption)}</p><a class="source" href="${c.url}">${esc(c.source)} ↗</a></figcaption></figure>`).join('');
   const links = bookmarks.map(([title,description,url])=>`<li><a href="${url}">${esc(title)} ↗</a><p>${esc(description)}</p></li>`).join('');
   return layout('About',b,'About','My interests, listening shelf, and the questions that shape my work.',`<div class="aboutgrid"><section class="tile bio">${portrait(b)}<h1>About me</h1><p class="intro">${esc(profile.about)}</p><a class="textlink" href="../#resume">My experiences →</a></section><section class="tile personal"><h2>Outside of class</h2><ul class="stars"><li>Avid movie watcher<ul class="stars"><li>Check out <a href="${letterboxd}">my Letterboxd</a> to see what I’ve been watching</li></ul></li><li>Newly established half-marathon runner</li><li>Big fan of everything outdoors</li><li>Reader</li><li>Computer gamer</li><li>Lover of symphonies</li></ul></section></div>
 <div class="about-notes">
   <section class="tile chapters"><h2>A brief timeline</h2><dl>${chapters}</dl></section>
   <section class="tile listening"><h2>what I’ve been listening to</h2><div class="album-pair">${albums}</div></section>
 </div>
-<section class="inspiration"><h2>Things that shape how I think</h2><div class="chartgrid">${graphics}</div><div class="ideasgrid"><section class="tile bookmarks"><h3>Causes &amp; ideas I come back to</h3><ul>${links}</ul></section><figure class="tile timeline"><img src="../media/timeline.webp" loading="lazy" alt="A timeline places early tools far to the left and agriculture and spaceflight close together at the recent end."><figcaption><h3>From stone tools to spaceships</h3><p>On this scale, agriculture and spaceflight look almost next door to each other. It makes the future feel much less settled.</p></figcaption></figure></div></section>`);
+<section class="tile bookmarks inspiration"><h2>Causes &amp; ideas I come back to</h2><ul>${links}</ul></section>`);
 }
 function allProjects(){let b='../';return layout('Projects',b,'Projects','Explore software projects, implementation details, and project links.',`<div class="pagehead"><h1>Projects I’ve been working on</h1><p>Software I’ve built with classmates, student teams, and on my own.</p></div><div class="projectgrid">${projects.map(p=>card(p,b)).join('')}</div>`);}
 function detail(p){
