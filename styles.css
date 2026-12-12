@@ -1033,8 +1033,8 @@ summary:focus-visible { outline:3px solid var(--blue); outline-offset:4px; }
 .stars a, .bookmarks a { text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:1px; }
 .about-notes, .ideasgrid, .chartgrid { margin-top:var(--gap); }
 .about-notes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--gap); }
-.about-notes > .inspiration { margin-top:0; }
-.chapters, .listening { padding:clamp(24px,3vw,38px); }
+.about-notes > .inspiration { grid-column:1/-1; margin-top:0; }
+.chapters, .listening, .watching { padding:clamp(24px,3vw,38px); }
 .chapters h2 { font-size:clamp(32px,3.2vw,43px); }
 .chapters dl { margin:20px 0 0; }
 .chapters dl>div { display:grid; grid-template-columns:6.5rem minmax(0,1fr); gap:14px; padding:13px 0; border-top:1px solid var(--line); }
@@ -1042,7 +1042,14 @@ summary:focus-visible { outline:3px solid var(--blue); outline-offset:4px; }
 .chapters dt { font:550 13px/1.55 ui-monospace,monospace; color:var(--blue); }
 .chapters dd { margin:0; max-width:54ch; line-height:1.48; }
 .listening { align-self:start; background:var(--soft); }
-.listening h2 { font-family:inherit; font-size:14px; font-weight:600; line-height:1.4; letter-spacing:0; }
+.listening h2, .watching h2 { font-family:inherit; font-size:14px; font-weight:600; line-height:1.4; letter-spacing:0; }
+.watching { align-self:start; background:#e8f3c6; }
+[data-theme=dark] .watching { background:#344329; }
+.film-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; margin-top:15px; }
+.film-poster, .film-poster img { display:block; border-radius:5px; }
+.film-poster img { width:100%; height:auto; aspect-ratio:2/3; box-shadow:0 2px 7px #13241929; }
+.film-poster:hover img { outline:2px solid var(--blue); outline-offset:2px; }
+@media (max-width:480px) { .film-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 .album-pair { max-width:280px; display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap:12px; margin-top:15px; }
 .recording { display:block; border-radius:5px; }
 .recording img { width:100%; height:auto; aspect-ratio:1; object-fit:cover; border-radius:5px; box-shadow:0 2px 7px #13241929; }
