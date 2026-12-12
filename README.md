@@ -6,7 +6,7 @@
 
 | I want to change… | Where to edit |
 | --- | --- |
-| My welcome, Letterboxd, contact message, timeline, music, charts or causes | [src/personal.mjs](src/personal.mjs). Each chart has its own caption, source link, image filename and alt text. |
+| My welcome, Letterboxd, contact message, timeline, music, films or causes | [src/personal.mjs](src/personal.mjs). Update the films list with a title, year, poster filename and Letterboxd URL. Put the poster in `public/media/`. |
 | Email, professional bio, portrait or social accounts | `profile` in [src/content.mjs](src/content.mjs). The portrait is a square image displayed as a circle. |
 | Résumé PDF | Replace [public/media/Ashley-Sawicke-Resume.pdf](public/media/Ashley-Sawicke-Resume.pdf) with the new PDF using the same name. The View Resume PDF buttons on Home and About open this file. |
 | Work experience, education or skills shown on Home and About | Edit `experience` and `education` in [src/content.mjs](src/content.mjs). These are independent of the PDF. Related project links live in `experiencePanel()` in [src/pages.mjs](src/pages.mjs). |

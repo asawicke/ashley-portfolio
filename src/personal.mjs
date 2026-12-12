@@ -20,6 +20,13 @@ export const recordings = [
   {title: 'Harp of Ages', composer: 'Michael Daugherty · Harp concerto', performers: 'Courtney Hershey Bress with the Colorado Symphony', cover: 'harp.webp', url: 'https://classical.music.apple.com/us/album/1758751609'}
 ];
 
+export const films = [
+  {title: 'Paris, Texas', year: 1984, poster: 'paris-texas.webp', url: 'https://letterboxd.com/film/paris-texas/'},
+  {title: 'Singin’ in the Rain', year: 1952, poster: 'singin-in-the-rain.webp', url: 'https://letterboxd.com/film/singin-in-the-rain/'},
+  {title: 'I’m Still Here', year: 2024, poster: 'im-still-here.webp', url: 'https://letterboxd.com/film/im-still-here-2024/'},
+  {title: 'Opening Night', year: 1977, poster: 'opening-night.webp', url: 'https://letterboxd.com/film/opening-night/'}
+];
+
 export const charts = [
   {title: 'What changed for children?', caption: 'A long view of survival through childhood. That steep drop makes me wonder what future generations could change just as dramatically.', source: 'Max Roser · Our World in Data', url: 'https://ourworldindata.org/child-mortality-in-the-past', image: 'mortality.webp', alt: 'Historical estimates cluster near one in two children dying before puberty. The chart ends at a global rate of 4.3% in 2020.'},
   {title: 'Who has time to spare?', caption: 'Putting working hours next to income changes how I think about who has time left over at the end of a week.', source: 'Gapminder graphic · Explore related Our World in Data chart', url: 'https://ourworldindata.org/grapher/annual-working-hours-per-worker-vs-gdp-per-capita-long-run', image: 'hours.webp', alt: 'A scatterplot compares countries by annual working hours and income. Many higher-income countries appear lower on the hours axis.'}
