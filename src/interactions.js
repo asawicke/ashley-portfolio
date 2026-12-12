@@ -16,9 +16,6 @@ if(document.querySelector('.homegrid')){
 const legacy={'#about':'about/','#projects':'projects/','#project-fruit-nutrition-app':'projects/fruit/','#project-quantum-uno':'projects/quantum-uno/','#project-graph-optimization':'projects/graph/'};
 if(legacy[location.hash])location.replace(legacy[location.hash]);
 }
-if (document.querySelector('.aboutgrid') && location.hash === '#resume') {
-  location.replace('../#resume');
-}
 
 const toggle = document.querySelector('[data-theme-toggle]');
 const root = document.documentElement;

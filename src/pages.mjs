@@ -23,21 +23,21 @@ function projectMeta(p) {
   return `<div class="projectmeta"><p class="label">${esc(p.context)}</p><span>${esc(p.date)}</span></div>`;
 }
 function card(p,base){return `<a class="tile project" href="${projectLink(p,base)}">${art(p,base)}<div class="cardcopy">${projectMeta(p)}<h2>${esc(p.title)}</h2><p>${esc(p.summary)}</p><span class="textlink">Inside the project →</span></div></a>`;}
-function experiencePanel() {
+function experiencePanel(base) {
   const related = {
     QuantUM: [['Quantum UNO','quantum-uno']],
     'Michigan Data Science Team': [['Fruit Nutrition App','fruit'],['Stock Market Data Summarizer','stock-summarizer']]
   };
   const jobs = experience.map((e, index) => {
-    const links = (related[e.org] || []).map(([title,id]) => `<a href="projects/${id}/">${esc(title)} →</a>`);
+    const links = (related[e.org] || []).map(([title,id]) => `<a href="${base}projects/${id}/">${esc(title)} →</a>`);
     return `<details class="experience-row" ${index === 0 ? 'open' : ''}><summary><span><strong>${esc(e.org)}</strong><small>${esc(e.role)}</small></span><span class="exp-date">${esc(e.date)}</span></summary><p>${esc(e.detail)}</p>${links.length ? `<div class="rolelinks">${links.join('')}</div>` : ''}</details>`;
   }).join('');
-  return `<section class="tile experience" id="resume"><div class="sectiontop"><h2>My experiences</h2><a class="pdf" href="${resumePdf}">View PDF ${arrow}</a></div>${jobs}<details class="experience-row education-row"><summary><strong>Education &amp; skills</strong></summary><p>${esc(education.school)}<br>${esc(education.degree)} · ${esc(education.minor)}<br>${esc(education.date)}</p><div class="rolelinks"><a href="projects/graph/">Routes and Networks →</a></div><ul class="tags">${education.skills.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></details></section>`;
+  return `<section class="tile experience" id="resume"><div class="sectiontop"><h2>My experiences</h2><a class="pdf" href="${base}${resumePdf}">View Resume PDF ${arrow}</a></div>${jobs}<details class="experience-row education-row"><summary><strong>Education &amp; skills</strong></summary><p>${esc(education.school)}<br>${esc(education.degree)} · ${esc(education.minor)}<br>${esc(education.date)}</p><div class="rolelinks"><a href="${base}projects/graph/">Routes and Networks →</a></div><ul class="tags">${education.skills.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></details></section>`;
 }
 
 function home() {
   const chosen = featured.map(id => projects.find(p => p.id === id));
-  return layout('Home','./','Home',profile.intro,`<div class="homegrid"><section class="tile hello"><div class="identity">${portrait('./')}<div>Computer Science and Engineering<br><span>Graduating May 2027<br><span class="school-name">University of Michigan,</span> <span class="school-city">Ann Arbor</span></span></div></div><h1>Hi, I’m <span>Ashley :)</span></h1><div class="welcome">${bio.map(s=>`<p>${esc(s)}</p>`).join('')}<p><a href="about/">Also</a>: ${esc(also)}</p></div></section>${experiencePanel()}</div><section class="highlights"><div class="sectiontop"><h2>A few projects</h2><a class="textlink" href="projects/">All projects →</a></div><div class="projectgrid">${chosen.map(p=>card(p,'./')).join('')}</div></section>`);
+  return layout('Home','./','Home',profile.intro,`<div class="homegrid"><section class="tile hello"><div class="identity">${portrait('./')}<div>Computer Science and Engineering<br><span>Graduating May 2027<br><span class="school-name">University of Michigan,</span> <span class="school-city">Ann Arbor</span></span></div></div><h1>Hi, I’m <span>Ashley :)</span></h1><div class="welcome">${bio.map(s=>`<p>${esc(s)}</p>`).join('')}<p><a href="about/">Also</a>: ${esc(also)}</p></div></section>${experiencePanel('./')}</div><section class="highlights"><div class="sectiontop"><h2>A few projects</h2><a class="textlink" href="projects/">All projects →</a></div><div class="projectgrid">${chosen.map(p=>card(p,'./')).join('')}</div></section>`);
 }
 
 function about() {
@@ -47,12 +47,13 @@ function about() {
   const albums = recordings.map(r =>
     `<a class="recording" href="${esc(r.url)}"><img src="../media/${esc(r.cover)}" alt="${esc(r.title)} — ${esc(r.composer)}" width="112" height="112" loading="lazy"></a>`).join('');
   const links = bookmarks.map(([title,description,url])=>`<li><a href="${url}">${esc(title)} ↗</a><p>${esc(description)}</p></li>`).join('');
-  return layout('About',b,'About','My interests, listening shelf, and the questions that shape my work.',`<div class="aboutgrid"><section class="tile bio">${portrait(b)}<h1>About me</h1><p class="intro">${esc(profile.about)}</p><a class="textlink" href="../#resume">My experiences →</a></section><section class="tile personal"><h2>Outside of class</h2><ul class="stars"><li>Avid movie watcher<ul class="stars"><li>Check out <a href="${letterboxd}">my Letterboxd</a> to see what I’ve been watching</li></ul></li><li>Newly established half-marathon runner</li><li>Big fan of everything outdoors</li><li>Reader</li><li>Computer gamer</li><li>Lover of symphonies</li></ul></section></div>
+  return layout('About',b,'About','My interests, listening shelf, and the questions that shape my work.',`<div class="aboutgrid"><section class="tile bio">${portrait(b)}<h1>About me</h1><p class="intro">${esc(profile.about)}</p><a class="textlink" href="#resume">My experiences →</a></section><section class="tile personal"><h2>Outside of class</h2><ul class="stars"><li>Avid movie watcher<ul class="stars"><li>Check out <a href="${letterboxd}">my Letterboxd</a> to see what I’ve been watching</li></ul></li><li>Newly established half-marathon runner</li><li>Big fan of everything outdoors</li><li>Reader</li><li>Computer gamer</li><li>Lover of symphonies</li></ul></section></div>
 <div class="about-notes">
   <section class="tile chapters"><h2>A brief timeline</h2><dl>${chapters}</dl></section>
+  ${experiencePanel(b)}
   <section class="tile listening"><h2>what I’ve been listening to</h2><div class="album-pair">${albums}</div></section>
-</div>
-<section class="tile bookmarks inspiration"><h2>Causes &amp; ideas I come back to</h2><ul>${links}</ul></section>`);
+  <section class="tile bookmarks inspiration"><h2>Causes &amp; ideas I come back to</h2><ul>${links}</ul></section>
+</div>`);
 }
 function allProjects(){let b='../';return layout('Projects',b,'Projects','Explore software projects, implementation details, and project links.',`<div class="pagehead"><h1>Projects I’ve been working on</h1><p>Software I’ve built with classmates, student teams, and on my own.</p></div><div class="projectgrid">${projects.map(p=>card(p,b)).join('')}</div>`);}
 function detail(p){
